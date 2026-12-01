@@ -8,7 +8,7 @@ Libraries used:
   1. SDL
 
 References used:
-    1. Game Programming in C++: Creating 3D Games, 1st edition, ISBN-13:9780134597317
+  1. Game Programming in C++: Creating 3D Games, 1st edition, ISBN-13:9780134597317
 
 AI Disclaimer:
 AI was used in this project to:
